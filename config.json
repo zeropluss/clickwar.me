@@ -1,0 +1,150 @@
+{
+    "site": {
+        "name": "网站名称",
+        "title": "网站标题",
+        "description": "网站描述 - 请替换为您的网站描述",
+        "url": "https://example.com",
+        "language": "zh-CN",
+        "charset": "UTF-8",
+        "author": "网站作者",
+        "keywords": ["关键词1", "关键词2", "关键词3"],
+        "logo": "/assets/images/logo.svg",
+        "favicon": "/assets/icons/favicon.ico"
+    },
+    "contact": {
+        "email": "info@example.com",
+        "phone": "+86 123 4567 8900",
+        "address": {
+            "street": "示例大厦 1001室",
+            "city": "北京市",
+            "region": "朝阳区",
+            "country": "中国",
+            "postalCode": "100000"
+        },
+        "social": {
+            "facebook": "",
+            "twitter": "",
+            "instagram": "",
+            "linkedin": "",
+            "youtube": "",
+            "wechat": ""
+        }
+    },
+    "seo": {
+        "googleAnalytics": "",
+        "googleTagManager": "",
+        "baiduAnalytics": "",
+        "sitemap": "/sitemap.xml",
+        "robots": "/robots.txt",
+        "verification": {
+            "google": "",
+            "baidu": "",
+            "bing": ""
+        }
+    },
+    "features": {
+        "pwa": true,
+        "darkMode": false,
+        "multiLanguage": false,
+        "search": false,
+        "comments": false,
+        "newsletter": false,
+        "cookies": true
+    },
+    "performance": {
+        "lazyLoading": true,
+        "imageOptimization": true,
+        "caching": true,
+        "compression": true,
+        "minification": true,
+        "cdn": ""
+    },
+    "security": {
+        "contentSecurityPolicy": true,
+        "https": true,
+        "hsts": true,
+        "xssProtection": true,
+        "frameOptions": "DENY"
+    },
+    "api": {
+        "baseUrl": "",
+        "version": "v1",
+        "timeout": 5000,
+        "retries": 3
+    },
+    "theme": {
+        "primaryColor": "#2563eb",
+        "secondaryColor": "#64748b",
+        "accentColor": "#f59e0b",
+        "backgroundColor": "#ffffff",
+        "textColor": "#1e293b",
+        "fontFamily": "Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+        "borderRadius": "0.375rem",
+        "boxShadow": "0 4px 6px -1px rgb(0 0 0 / 0.1)"
+    },
+    "layout": {
+        "containerMaxWidth": "1280px",
+        "headerHeight": "64px",
+        "footerHeight": "auto",
+        "sidebarWidth": "256px",
+        "gridColumns": 12,
+        "gridGutter": "24px"
+    },
+    "forms": {
+        "contactForm": {
+            "enabled": true,
+            "fields": ["name", "email", "phone", "subject", "message"],
+            "validation": true,
+            "captcha": false,
+            "emailNotification": true
+        },
+        "newsletter": {
+            "enabled": false,
+            "provider": "",
+            "listId": ""
+        }
+    },
+    "integrations": {
+        "googleMaps": {
+            "enabled": false,
+            "apiKey": "",
+            "center": {
+                "lat": 39.9042,
+                "lng": 116.4074
+            },
+            "zoom": 15
+        },
+        "payment": {
+            "enabled": false,
+            "providers": ["stripe", "paypal", "alipay", "wechatpay"]
+        },
+        "chat": {
+            "enabled": false,
+            "provider": "",
+            "settings": {}
+        }
+    },
+    "development": {
+        "debug": false,
+        "sourceMap": false,
+        "hotReload": false,
+        "mockApi": false
+    },
+    "build": {
+        "outputDir": "dist",
+        "assetsDir": "assets",
+        "publicPath": "/",
+        "generateSitemap": true,
+        "generateRobots": true,
+        "optimizeImages": true,
+        "bundleAnalyzer": false
+    },
+    "deployment": {
+        "target": "static",
+        "provider": "",
+        "branch": "main",
+        "buildCommand": "npm run build",
+        "outputDir": "dist",
+        "environmentVariables": {}
+    }
+} 

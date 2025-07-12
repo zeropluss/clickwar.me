@@ -1,0 +1,53 @@
+# whisperfromthestar.org
+> whisperfromthestar.org is a multilingual sci-fi & AI interactive content platform, offering original articles, community, news, user submissions, and legal resources in English, Chinese, Japanese, and Korean. The site is designed for global users interested in science fiction, AI, and interactive storytelling.
+
+## Core Content
+- [Home (EN)](https://whisperfromthestar.org/index.html): Main landing page with project overview, latest news, and navigation to all sections.
+- [Home (ZH)](https://whisperfromthestar.org/index.zh.html): 中文首页，包含项目简介、最新动态、导航。
+- [Home (JA)](https://whisperfromthestar.org/index.ja.html): 日本語トップページ、プロジェクト概要、最新情報、全セクションへのナビ。
+- [Home (KO)](https://whisperfromthestar.org/index.ko.html): 한국어 홈, 프로젝트 개요, 최신 소식, 전체 섹션 네비게이션.
+- [About](https://whisperfromthestar.org/about.html): Project background, team introduction, vision, and mission.
+- [About (ZH)](https://whisperfromthestar.org/about.zh.html): 团队介绍、愿景、项目背景。
+- [About (JA)](https://whisperfromthestar.org/about.ja.html): チーム紹介、ビジョン、プロジェクト背景。
+- [About (KO)](https://whisperfromthestar.org/about.ko.html): 팀 소개, 비전, 프로젝트 배경.
+- [Contact](https://whisperfromthestar.org/contact.html): Contact form, support email, team info, and social links.
+- [Contact (ZH)](https://whisperfromthestar.org/contact.zh.html): 联系方式、团队介绍、隐私声明。
+- [Contact (JA)](https://whisperfromthestar.org/contact.ja.html): 連絡先、チーム紹介、プライバシー説明。
+- [Contact (KO)](https://whisperfromthestar.org/contact.ko.html): 연락처, 팀 소개, 개인정보 안내.
+- [FAQ](https://whisperfromthestar.org/faq.html): Frequently asked questions about account, privacy, community, and submissions.
+- [FAQ (ZH)](https://whisperfromthestar.org/faq.zh.html): 账号、隐私、社区、投稿等常见问题。
+- [FAQ (JA)](https://whisperfromthestar.org/faq.ja.html): アカウント、プライバシー、コミュニティ、投稿などのFAQ。
+- [FAQ (KO)](https://whisperfromthestar.org/faq.ko.html): 계정, 개인정보, 커뮤니티, 콘텐츠 제출 등 FAQ.
+- [News](https://whisperfromthestar.org/news.html): Announcements, development logs, user submissions, and community news.
+- [News (ZH)](https://whisperfromthestar.org/news.zh.html): 最新公告、开发日志、用户投稿、社区新闻。
+- [News (JA)](https://whisperfromthestar.org/news.ja.html): 最新ニュース、開発ログ、ユーザー投稿、コミュニティ情報。
+- [News (KO)](https://whisperfromthestar.org/news.ko.html): 최신 소식, 개발 로그, 사용자 투고, 커뮤니티 뉴스.
+- [Community](https://whisperfromthestar.org/community.html): Community introduction, rules, user submissions, event announcements.
+- [Community (ZH)](https://whisperfromthestar.org/community.zh.html): 社区介绍、互动守则、用户投稿、活动公告。
+- [Community (JA)](https://whisperfromthestar.org/community.ja.html): コミュニティ紹介、交流ルール、ユーザー投稿、イベント告知。
+- [Community (KO)](https://whisperfromthestar.org/community.ko.html): 커뮤니티 소개, 소통 규칙, 사용자 투고, 이벤트 공지.
+- [Terms](https://whisperfromthestar.org/terms.html): Terms of service, user rights and obligations, copyright, disclaimer.
+- [Terms (ZH)](https://whisperfromthestar.org/terms.zh.html): 服务条款、用户权利与义务、免责声明、知识产权声明。
+- [Terms (JA)](https://whisperfromthestar.org/terms.ja.html): 利用規約、ユーザー権利と義務、免責事項、知的財産権。
+- [Terms (KO)](https://whisperfromthestar.org/terms.ko.html): 이용약관, 사용자 권리와 의무, 면책조항, 지적재산권 안내.
+- [Privacy](https://whisperfromthestar.org/privacy.html): Privacy policy, data collection and use, user rights, cookies, third-party services.
+- [Privacy (ZH)](https://whisperfromthestar.org/privacy.zh.html): 隐私政策、数据收集与使用、用户权利、Cookie政策、第三方服务。
+- [Privacy (JA)](https://whisperfromthestar.org/privacy.ja.html): プライバシーポリシー、データ収集・利用、ユーザー権利、Cookieポリシー、第三者サービス。
+- [Privacy (KO)](https://whisperfromthestar.org/privacy.ko.html): 개인정보처리방침, 데이터 수집 및 이용, 사용자 권리, 쿠키 정책, 제3자 서비스 안내.
+- [Blog](https://whisperfromthestar.org/blog.html): Official blog, devlog, user submissions, multilingual.
+- [Blog (ZH)](https://whisperfromthestar.org/blog.zh.html): 官方博客、开发日志、用户投稿、中文。
+- [Blog (JA)](https://whisperfromthestar.org/blog.ja.html): 公式ブログ、開発ログ、ユーザー投稿、日本語。
+- [Blog (KO)](https://whisperfromthestar.org/blog.ko.html): 공식 블로그, 개발 로그, 사용자 투고, 한국어.
+
+## Resources
+- [FAQ](https://whisperfromthestar.org/faq.html): User help and support, multilingual
+- [Contact](https://whisperfromthestar.org/contact.html): Contact and feedback, multilingual
+- [Community](https://whisperfromthestar.org/community.html): Community guidelines, multilingual
+- [News](https://whisperfromthestar.org/news.html): Latest updates, multilingual
+- [Terms](https://whisperfromthestar.org/terms.html): Legal, multilingual
+- [Privacy](https://whisperfromthestar.org/privacy.html): Data policy, multilingual
+- [Blog](https://whisperfromthestar.org/blog.html): Blog, devlog, user submissions, multilingual
+
+## Optional
+- [About](https://whisperfromthestar.org/about.html): Project background, team, vision
+- [Home](https://whisperfromthestar.org/index.html): Main landing page 

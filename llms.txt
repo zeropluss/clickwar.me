@@ -1,0 +1,26 @@
+# 网站名称模板
+
+> 这是一个高质量的HTML网站模板，专为快速创建现代化、响应式的网站而设计。包含完整的页面结构、样式系统和功能模块。
+
+本模板遵循现代Web开发最佳实践，采用语义化HTML5、模块化CSS和渐进式JavaScript增强。支持SEO优化、AI爬虫友好、多语言准备和移动端适配。
+
+## 核心页面
+- [首页](https://example.com/)：网站主页，展示核心内容和导航
+- [关于我们](https://example.com/about.html)：公司或个人介绍页面
+- [联系方式](https://example.com/contact.html)：联系信息和表单
+- [隐私政策](https://example.com/privacy.html)：隐私保护政策
+- [服务条款](https://example.com/terms.html)：使用条款和法律声明
+
+## 技术文档
+- [样式指南](https://example.com/css/main.css)：完整的CSS样式系统
+- [组件库](https://example.com/css/components.css)：可复用的UI组件
+- [JavaScript模块](https://example.com/js/main.js)：交互功能和工具函数
+
+## 配置文件
+- [网站配置](https://example.com/config.json)：网站基本设置和参数
+- [PWA清单](https://example.com/manifest.json)：渐进式Web应用配置
+
+## 可选资源
+- [字体文件](https://example.com/assets/fonts/)：自定义字体资源
+- [图标库](https://example.com/assets/icons/)：SVG图标集合
+- [图片资源](https://example.com/assets/images/)：网站图片素材 
