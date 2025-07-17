@@ -91,106 +91,59 @@
     font-size: var(--text-xl);
 }
 
-/* 导航组件 */
-.header {
-    background-color: var(--white);
-    border-bottom: 1px solid var(--gray-200);
-    position: sticky;
-    top: 0;
-    z-index: 50;
-    backdrop-filter: blur(10px);
-}
-
+/* 导航栏 */
 .navbar {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: var(--spacing-4) 0;
+  background: var(--color-bg-card);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 2rem;
+  box-shadow: 0 2px 16px #0008;
+  padding-top: 1.2em;
+  padding-bottom: 1.2em;
 }
-
-.navbar-brand {
-    display: flex;
-    align-items: center;
+.navbar ul {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
 }
-
+.navbar a {
+  color: var(--color-text-main);
+  font-family: 'Orbitron', 'Rajdhani', Arial, sans-serif;
+  font-weight: 700;
+  font-size: 1.1em;
+  padding: 0.5em 1em;
+  border-radius: 6px;
+  transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+}
+.navbar a.active, .navbar a:hover {
+  background: var(--color-primary);
+  color: var(--color-bg-main);
+  box-shadow: 0 0 10px var(--color-primary);
+}
 .logo {
-    display: flex;
-    align-items: center;
-    font-size: var(--text-xl);
-    font-weight: 600;
-    color: var(--gray-900);
+  font-family: 'Orbitron', 'Rajdhani', Arial, sans-serif;
+  font-size: 2em;
+  color: var(--color-accent);
+  letter-spacing: 2px;
+  text-shadow: 0 0 8px var(--color-accent);
 }
 
-.navbar-menu {
-    display: flex;
-    align-items: center;
+/* Logo图片适配 */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.7em;
 }
-
-.navbar-nav {
-    display: flex;
-    align-items: center;
-    list-style: none;
-    margin: 0;
-    padding: 0;
-    gap: var(--spacing-6);
+.logo img {
+  height: 40px;
+  max-width: 120px;
+  display: block;
 }
-
-.nav-item {
-    margin: 0;
-}
-
-.nav-link {
-    display: block;
-    padding: var(--spacing-2) var(--spacing-3);
-    color: var(--gray-700);
-    font-weight: 500;
-    border-radius: var(--radius-md);
-    transition: all var(--transition-fast);
-}
-
-.nav-link:hover {
-    color: var(--primary-color);
-    background-color: var(--gray-50);
-}
-
-.nav-link.active {
-    color: var(--primary-color);
-    background-color: var(--gray-100);
-}
-
-/* 移动端导航切换按钮 */
-.navbar-toggle {
-    display: none;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    width: 40px;
-    height: 40px;
-    background: none;
-    border: none;
-    cursor: pointer;
-    padding: 0;
-}
-
-.navbar-toggle span {
-    display: block;
-    width: 20px;
-    height: 2px;
-    background-color: var(--gray-700);
-    margin: 2px 0;
-    transition: all var(--transition-fast);
-}
-
-.navbar-toggle.active span:nth-child(1) {
-    transform: rotate(45deg) translate(5px, 5px);
-}
-
-.navbar-toggle.active span:nth-child(2) {
-    opacity: 0;
-}
-
-.navbar-toggle.active span:nth-child(3) {
-    transform: rotate(-45deg) translate(7px, -6px);
+@media (max-width: 600px) {
+  .logo img { height: 32px; max-width: 80px; }
 }
 
 /* 英雄区域 */
@@ -602,7 +555,7 @@
     margin-bottom: 0;
 }
 
-/* 页脚 */
+/* Footer */
 .footer {
     background-color: var(--gray-900);
     color: var(--gray-300);
@@ -702,6 +655,50 @@
     color: var(--gray-700);
 }
 
+/* 表格（如排行榜） */
+.leaderboard-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--color-bg-card);
+  color: var(--color-text-main);
+  font-family: 'Rajdhani', Arial, sans-serif;
+  margin: 1.5em 0;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 16px #0008;
+}
+.leaderboard-table th, .leaderboard-table td {
+  padding: 1em;
+  text-align: center;
+  border-bottom: 1px solid #222;
+  padding-top: 1.2em;
+  padding-bottom: 1.2em;
+}
+.leaderboard-table th {
+  background: var(--color-bg-main);
+  color: var(--color-accent);
+  font-size: 1.1em;
+  letter-spacing: 1px;
+}
+.leaderboard-table tr:nth-child(even) {
+  background: #181828;
+}
+
+/* 卡片/模块 */
+.feature-box, .gameplay-box, .strategy-box, .community-box, .news-box, .faq-box, .privacy-box, .terms-box {
+  background: var(--color-bg-card);
+  border-radius: 12px;
+  box-shadow: 0 2px 16px #0008;
+  padding: 2rem;
+  margin-bottom: 2rem;
+}
+
+/* 按钮组 */
+.btn-group {
+  display: flex;
+  gap: 1em;
+}
+
 /* 响应式设计 */
 @media (max-width: 768px) {
     .navbar-menu {
@@ -772,4 +769,72 @@
     .hero-title {
         font-size: var(--text-6xl);
     }
+} 
+
+@media (max-width: 800px) {
+  .navbar, .footer-grid {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1rem;
+  }
+  .navbar ul {
+    gap: 0.5rem;
+  }
+  .footer-grid {
+    font-size: 0.95em;
+  }
+} 
+
+@media (max-width: 900px) {
+  .footer-grid {
+    padding-top: 1em;
+    padding-bottom: 1em;
+  }
+  .leaderboard-table th, .leaderboard-table td {
+    padding-top: 0.7em;
+    padding-bottom: 0.7em;
+  }
+} 
+
+/* 优化footer布局和留白 */
+.footer-grid {
+  background: var(--color-bg-card);
+  color: var(--color-text-secondary);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2.5em 1em 2em 1em;
+  font-family: 'Rajdhani', Arial, sans-serif;
+  font-size: 1.05em;
+  border-top: 1px solid #222;
+  box-shadow: 0 -2px 16px #0008;
+  gap: 0.7em;
+}
+.footer-grid .footer-links {
+  display: flex;
+  gap: 2em;
+  margin-top: 0.5em;
+  margin-bottom: 0.2em;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.footer-grid a {
+  color: var(--color-secondary);
+  font-size: 0.98em;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.footer-grid a:hover {
+  color: var(--color-accent);
+}
+@media (max-width: 600px) {
+  .footer-grid {
+    padding: 1.2em 0.5em 1.2em 0.5em;
+    font-size: 0.97em;
+    gap: 0.5em;
+  }
+  .footer-grid .footer-links {
+    gap: 1em;
+  }
 } 

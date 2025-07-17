@@ -1,7 +1,6 @@
-# ZonitasCap.org - Professional Digital Marketing & Web Development Services
-# SEO-optimized robots.txt for search engines and AI crawlers
+# clickwar.info robots.txt
 
-# 常规搜索引擎规则
+# Standard search engine rules
 User-agent: *
 Allow: /
 Disallow: /admin/
@@ -13,10 +12,10 @@ Disallow: /404
 Disallow: /500
 Disallow: /*.json$
 
-# 网站地图
-Sitemap: https://zonitascap.org/sitemap.xml
+# Sitemap
+Sitemap: https://clickwar.info/sitemap.xml
 
-# AI爬虫特定规则 - 允许访问数字营销内容
+# AI crawler rules
 User-agent: GPTBot
 User-agent: Claude-Web
 User-agent: Anthropic-AI
@@ -31,14 +30,19 @@ User-agent: Bard
 User-agent: PaLM
 User-agent: Gemini
 User-agent: OpenAI-SearchBot
-Allow: /
+Allow: /llms.txt
+Allow: /llms-full.txt
 Allow: /index.html
 Allow: /about.html
-Allow: /contact.html
+Allow: /leaderboard.html
+Allow: /community.html
 Allow: /privacy.html
 Allow: /terms.html
+Disallow: /user-content/
+Disallow: /admin/
+Disallow: /private/
 
-# Google搜索引擎优化
+# Googlebot
 User-agent: Googlebot
 Allow: /
 Disallow: /admin/
@@ -49,7 +53,8 @@ Disallow: /static/
 Disallow: /404
 Disallow: /500
 Disallow: /*.json$
-# 其他搜索引擎
+
+# Other search engines
 User-agent: Bingbot
 User-agent: Slurp
 User-agent: DuckDuckBot
@@ -59,7 +64,7 @@ Allow: /
 Disallow: /admin/
 Disallow: /private/
 
-# SEO工具爬虫 - 允许访问用于SEO分析
+# SEO tools
 User-agent: SemrushBot
 User-agent: AhrefsBot
 User-agent: MJ12bot
@@ -69,5 +74,4 @@ Allow: /
 Disallow: /admin/
 Disallow: /private/
 
-# 爬取延迟设置
 Crawl-delay: 1

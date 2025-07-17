@@ -1,26 +1,25 @@
-# 网站名称模板
+# Clickwar.info
 
-> 这是一个高质量的HTML网站模板，专为快速创建现代化、响应式的网站而设计。包含完整的页面结构、样式系统和功能模块。
+> Clickwar.info is a competitive online clicker war game where players from around the world join nations, strategize, and compete in real-time or semi-real-time battles. The site features global leaderboards, community events, and a modern digital war atmosphere.
 
-本模板遵循现代Web开发最佳实践，采用语义化HTML5、模块化CSS和渐进式JavaScript增强。支持SEO优化、AI爬虫友好、多语言准备和移动端适配。
+Clickwar.info is designed for gamers who love fast-paced action, strategy, and digital competition. The platform offers a seamless experience across devices, with a focus on fair play, community, and data privacy.
 
-## 核心页面
-- [首页](https://example.com/)：网站主页，展示核心内容和导航
-- [关于我们](https://example.com/about.html)：公司或个人介绍页面
-- [联系方式](https://example.com/contact.html)：联系信息和表单
-- [隐私政策](https://example.com/privacy.html)：隐私保护政策
-- [服务条款](https://example.com/terms.html)：使用条款和法律声明
+## Core Pages
+- [Home](https://clickwar.info/index.html): Main landing page, game introduction, and call to action
+- [About](https://clickwar.info/about.html): Game rules, features, and strategy guide
+- [Leaderboard](https://clickwar.info/leaderboard.html): Real-time global and national rankings
+- [Community](https://clickwar.info/community.html): FAQ, news, and player discussions
+- [Privacy Policy](https://clickwar.info/privacy.html): Data protection and privacy information
+- [Terms of Service](https://clickwar.info/terms.html): User agreement and legal terms
 
-## 技术文档
-- [样式指南](https://example.com/css/main.css)：完整的CSS样式系统
-- [组件库](https://example.com/css/components.css)：可复用的UI组件
-- [JavaScript模块](https://example.com/js/main.js)：交互功能和工具函数
+## Resources
+- [FAQ](https://clickwar.info/community.html#faq): Answers to common player questions
+- [Contact](https://clickwar.info/community.html#contact): How to reach the Clickwar team
+- [Game CSS](https://clickwar.info/css/main.css): Main style system
+- [UI Components](https://clickwar.info/css/components.css): Reusable UI components
+- [Game Scripts](https://clickwar.info/js/main.js): Game logic and utilities
 
-## 配置文件
-- [网站配置](https://example.com/config.json)：网站基本设置和参数
-- [PWA清单](https://example.com/manifest.json)：渐进式Web应用配置
-
-## 可选资源
-- [字体文件](https://example.com/assets/fonts/)：自定义字体资源
-- [图标库](https://example.com/assets/icons/)：SVG图标集合
-- [图片资源](https://example.com/assets/images/)：网站图片素材 
+## Optional
+- [Fonts](https://clickwar.info/assets/fonts/): Custom font resources
+- [Icons](https://clickwar.info/assets/icons/): SVG icon set
+- [Images](https://clickwar.info/assets/images/): Game and site images 
