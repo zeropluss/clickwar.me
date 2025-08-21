@@ -6,70 +6,105 @@
     
     <!-- Main Pages -->
     <url>
-        <loc>https://clickwar.info/</loc>
-        <lastmod>2024-12-19</lastmod>
+        <loc>https://clickwar.me/</loc>
+        <lastmod>2024-08-21</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
     </url>
     <url>
-        <loc>https://clickwar.info/index.html</loc>
-        <lastmod>2024-12-19</lastmod>
+        <loc>https://clickwar.me/index.html</loc>
+        <lastmod>2024-08-21</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
     </url>
     <url>
-        <loc>https://clickwar.info/about.html</loc>
-        <lastmod>2024-12-19</lastmod>
-        <changefreq>weekly</changefreq>
+        <loc>https://clickwar.me/about.html</loc>
+        <lastmod>2024-08-21</lastmod>
+        <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
     <url>
-        <loc>https://clickwar.info/leaderboard.html</loc>
-        <lastmod>2024-12-19</lastmod>
-        <changefreq>weekly</changefreq>
+        <loc>https://clickwar.me/contact.html</loc>
+        <lastmod>2024-08-21</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://clickwar.me/leaderboard.html</loc>
+        <lastmod>2024-08-21</lastmod>
+        <changefreq>daily</changefreq>
         <priority>0.9</priority>
     </url>
     <url>
-        <loc>https://clickwar.info/community.html</loc>
-        <lastmod>2024-12-19</lastmod>
+        <loc>https://clickwar.me/community.html</loc>
+        <lastmod>2024-08-21</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
-        <loc>https://clickwar.info/privacy.html</loc>
-        <lastmod>2024-12-19</lastmod>
+        <loc>https://clickwar.me/blog.html</loc>
+        <lastmod>2024-08-21</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://clickwar.me/faq.html</loc>
+        <lastmod>2024-08-21</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://clickwar.me/news.html</loc>
+        <lastmod>2024-08-21</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    
+    <!-- Legal Pages -->
+    <url>
+        <loc>https://clickwar.me/privacy.html</loc>
+        <lastmod>2024-08-21</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.5</priority>
     </url>
     <url>
-        <loc>https://clickwar.info/terms.html</loc>
-        <lastmod>2024-12-19</lastmod>
+        <loc>https://clickwar.me/terms.html</loc>
+        <lastmod>2024-08-21</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.5</priority>
     </url>
+    
+    <!-- Blog Articles -->
+    <url>
+        <loc>https://clickwar.me/articles/ultimate-clickwar-guide.html</loc>
+        <lastmod>2024-08-21</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://clickwar.me/articles/evolution-of-clicker-games.html</loc>
+        <lastmod>2024-08-21</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://clickwar.me/articles/leaderboard-strategies.html</loc>
+        <lastmod>2024-08-21</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    
     <!-- Important Static Files -->
     <url>
-        <loc>https://clickwar.info/robots.txt</loc>
-        <lastmod>2024-12-19</lastmod>
+        <loc>https://clickwar.me/robots.txt</loc>
+        <lastmod>2024-08-21</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.3</priority>
     </url>
     <url>
-        <loc>https://clickwar.info/sitemap.xml</loc>
-        <lastmod>2024-12-19</lastmod>
+        <loc>https://clickwar.me/sitemap.xml</loc>
+        <lastmod>2024-08-21</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.3</priority>
     </url>
-    <url>
-        <loc>https://clickwar.info/llms.txt</loc>
-        <lastmod>2024-12-19</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.3</priority>
-    </url>
-    <url>
-        <loc>https://clickwar.info/llms-full.txt</loc>
-        <lastmod>2024-12-19</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.3</priority>
-    </url>
-</urlset> 
+</urlset>

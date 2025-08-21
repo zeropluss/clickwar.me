@@ -1,4 +1,4 @@
-# clickwar.info robots.txt
+# clickwar.me robots.txt
 
 # Standard search engine rules
 User-agent: *
@@ -13,7 +13,7 @@ Disallow: /500
 Disallow: /*.json$
 
 # Sitemap
-Sitemap: https://clickwar.info/sitemap.xml
+Sitemap: https://clickwar.me/sitemap.xml
 
 # AI crawler rules
 User-agent: GPTBot
@@ -34,8 +34,12 @@ Allow: /llms.txt
 Allow: /llms-full.txt
 Allow: /index.html
 Allow: /about.html
+Allow: /contact.html
 Allow: /leaderboard.html
 Allow: /community.html
+Allow: /blog.html
+Allow: /faq.html
+Allow: /news.html
 Allow: /privacy.html
 Allow: /terms.html
 Disallow: /user-content/
