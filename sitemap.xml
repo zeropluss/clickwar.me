@@ -93,6 +93,24 @@
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
+    <url>
+        <loc>https://clickwar.me/articles/psychology-behind-clicker-games.html</loc>
+        <lastmod>2024-08-23</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://clickwar.me/articles/building-gaming-communities.html</loc>
+        <lastmod>2024-08-23</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://clickwar.me/articles/competitive-gaming-mindset.html</loc>
+        <lastmod>2024-08-23</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
     
     <!-- Important Static Files -->
     <url>
