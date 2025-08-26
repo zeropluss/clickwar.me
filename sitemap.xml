@@ -111,6 +111,48 @@
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
+    <url>
+        <loc>https://clickwar.me/articles/mastering-mouse-clicking-techniques.html</loc>
+        <lastmod>2024-08-25</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://clickwar.me/articles/history-of-competitive-gaming.html</loc>
+        <lastmod>2024-08-25</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://clickwar.me/articles/mobile-gaming-revolution.html</loc>
+        <lastmod>2024-08-25</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://clickwar.me/articles/browser-games-versus-native-apps.html</loc>
+        <lastmod>2024-08-25</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://clickwar.me/articles/gaming-ergonomics-and-health.html</loc>
+        <lastmod>2024-08-25</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://clickwar.me/articles/future-of-online-gaming.html</loc>
+        <lastmod>2024-08-25</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://clickwar.me/articles/gaming-community-toxicity-solutions.html</loc>
+        <lastmod>2024-08-25</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
     
     <!-- Important Static Files -->
     <url>
